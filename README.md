@@ -7,7 +7,7 @@
 ## Package Contents
 
 1. **`Eric_Francis_Kariri_Kenya_FGM_Report_2018-2026.pdf`** (`.docx` included)  
-   Main research report synthesizing longitudinal KDHS data (1998–2022), constitutional jurisprudence, prosecution audits, verified Kenyan newspaper records (2022–Dec 2026), and primary archival evidence.
+   Main research report (v1.1, 38 pp.) synthesizing longitudinal KDHS data (1998–2022), constitutional jurisprudence, prosecution audits, primary archival evidence, and all **15 verified Kenyan newspaper excerpts embedded directly in Appendix C (Section 6.4)**.
 
 2. **`Companion_Research_Guides/Kenya_and_Kikuyu_FGM_Publications.pdf`**  
    Annotated bibliography, scholarly guide, and verified press index.
